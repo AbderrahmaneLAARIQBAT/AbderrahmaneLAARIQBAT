@@ -44,7 +44,11 @@ My interests combine mathematical foundations, machine learning engineering, dee
 
 **🐍 Programming & Data Science**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,sql,numpy,pandas&theme=dark" alt="Programming & Data Science"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,java,c,js,sql,numpy,pandas&theme=dark" alt="Programming & Data Science"/>
+
+**💻 Languages & Data Engineering**
+
+Java · C · JavaScript · SQL · PySpark · Kafka · Airflow
 
 **🧠 Machine Learning & Deep Learning**
 
