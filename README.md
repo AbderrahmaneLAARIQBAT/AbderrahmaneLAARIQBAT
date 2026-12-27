@@ -42,13 +42,17 @@ My interests combine mathematical foundations, machine learning engineering, dee
 
 <div align="center">
 
-**🐍 Programming & Data Science**
+**💻 Programming**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,c,js,sql,numpy,pandas&theme=dark" alt="Programming & Data Science"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,js,java&theme=dark" alt="Python, C++, C, JavaScript, Java"/>
 
-**💻 Languages & Data Engineering**
+**🗄️ Data Engineering**
 
-Java · C · JavaScript · SQL · PySpark · Kafka · Airflow
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka"/>
+<img src="https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow"/>
+<img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white" alt="MinIO"/>
 
 **🧠 Machine Learning & Deep Learning**
 
